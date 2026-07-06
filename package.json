@@ -1,0 +1,31 @@
+{
+  "name": "framework-detector",
+  "version": "0.1.0",
+  "description": "Detect a website's framework and rendering model (CSR/SSR/SSG) from a URL or package.json.",
+  "type": "module",
+  "license": "MIT",
+  "main": "index.js",
+  "bin": {
+    "framework-detector": "cli.js"
+  },
+  "repository": "github:nometria/framework-detector",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "framework-detection",
+    "react",
+    "nextjs",
+    "ssr",
+    "csr",
+    "wappalyzer-alternative"
+  ],
+  "files": [
+    "index.js",
+    "cli.js",
+    "README.md"
+  ]
+}
